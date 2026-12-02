@@ -31,7 +31,10 @@ export const viewport: Viewport = {
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="es" className={`${archivo.variable} ${caveatBrush.variable}`}>
-      <body>{children}</body>
+      <body>
+        {children}
+        <footer className="firma-autor" style={{ position: "relative", zIndex: 1, textAlign: "center", padding: "24px 16px", fontSize: 12, opacity: 0.7 }}>© 2026 Emiliano Santo Tomás</footer>
+      </body>
     </html>
   );
 }
